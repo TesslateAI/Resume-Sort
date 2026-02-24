@@ -1,0 +1,24 @@
+# Large files
+Consolidated Resumes.pdf
+page_images/
+page_images_rotated/
+
+# OCR output (can be regenerated)
+ocr_output/
+
+# Windows shortcuts
+*.lnk
+
+# Sensitive data
+resume_database.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+
+# Claude
+.claude/
